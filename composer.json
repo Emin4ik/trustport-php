@@ -1,0 +1,22 @@
+{
+  "name": "trustport/sdk",
+  "description": "Trustport — passkey-based phone verification. Server-side SDK for PHP.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["trustport", "auth", "passkey", "webauthn", "2fa", "mfa", "qr-login"],
+  "homepage": "https://trustport.vospen.com/docs",
+  "support": {
+    "issues": "https://github.com/Emin4ik/trustport-php/issues",
+    "source": "https://github.com/Emin4ik/trustport-php"
+  },
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Trustport\\": "src/"
+    }
+  }
+}
